@@ -1,0 +1,6 @@
+{
+  "name": "Simulasi Interaktif Metabolisme Sel",
+  "description": "Simulasi Interaktif Metabolisme Sel untuk SMA - Enzim, Katabolisme, Anabolisme, dan LKPD Digital",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
